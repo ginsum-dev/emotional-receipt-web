@@ -33,10 +33,39 @@
         line-height: 1.7;
         word-break: keep-all;
       }
+      .site-header {
+        display: flex;
+        width: min(860px, calc(100% - 32px));
+        min-height: 72px;
+        margin: 0 auto;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+      }
+
+      .brand {
+        color: var(--accent);
+        font-size: 15px;
+        font-weight: 600;
+        letter-spacing: -0.025em;
+        text-decoration: none;
+      }
+
+      .site-header nav {
+        display: flex;
+        gap: 18px;
+      }
+
+      .site-header nav a {
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 500;
+        text-decoration: none;
+      }
 
       main {
         width: min(860px, calc(100% - 32px));
-        margin: 40px auto;
+        margin: 12px auto 40px;
         padding: clamp(24px, 5vw, 56px);
         border: 1px solid var(--border);
         border-radius: 18px;
@@ -51,7 +80,7 @@
 
       h1 {
         margin: 0 0 8px;
-        font-size: clamp(28px, 5vw, 40px);
+        font-size: clamp(28px, 3vw, 28px);
         letter-spacing: -0.04em;
       }
 
@@ -143,10 +172,17 @@
     </style>
   </head>
   <body>
+    <header class="site-header">
+      <a class="brand" href="../">감정소비 영수증</a>
+      <nav aria-label="주요 메뉴">
+        <a href="../">앱 소개</a>
+        <a href="../support/">지원</a>
+      </nav>
+    </header>
     <main>
       <header>
         <h1>개인정보처리방침</h1>
-        <p class="meta">감정소비 영수증 · 시행일 2026년 8월 22일</p>
+        <p class="meta">감정소비 영수증 · 시행일 2026년 8월 28일</p>
       </header>
 
       <div class="summary">
@@ -322,9 +358,14 @@
           법령상 보존 의무가 생긴 정보는 다른 정보와 분리하여 해당 기간만 보관한
           뒤 파기합니다.
         </li>
+        <li>
+          감정소비 영수증은 이름이나 이메일을 계정 식별 정보로 수집하지 않습니다. 앱을
+          삭제하여 인증 세션을 잃은 뒤에는 운영자가 특정 기록이 요청자의 것인지
+          확인하기 어려울 수 있으므로, 전체 삭제가 필요하다면 앱을 삭제하기 전에
+          설정의 삭제 기능을 이용해 주세요.
+        </li>
       </ul>
-
-      <h2>8. 이용자의 권리와 행사 방법</h2>
+      <!-- <h2>8. 이용자의 권리와 행사 방법</h2>
       <p>
         이용자는 자신의 개인정보에 대한 열람, 정정, 삭제, 처리정지 또는 동의
         철회를 요청할 수 있습니다. 계정과 전체 기록 삭제는 앱 설정에서 직접
@@ -335,9 +376,9 @@
         삭제하여 인증 세션을 잃은 뒤에는 운영자가 특정 기록이 요청자의 것인지
         확인하기 어려울 수 있으므로, 전체 삭제가 필요하다면 앱을 삭제하기 전에
         설정의 삭제 기능을 이용해 주세요.
-      </p>
+      </p> -->
 
-      <h2>9. 자동 수집 장치 및 서비스 이용 통계</h2>
+      <h2>8. 자동 수집 장치 및 서비스 이용 통계</h2>
       <p>
         앱은 광고 식별자, 연락처, 정밀 위치정보 또는 다른 앱·웹사이트의 활동을
         수집하지 않으며 맞춤형 광고나 교차 서비스 추적을 하지 않습니다. Mixpanel
@@ -346,7 +387,7 @@
         식별자와 연결하지 않습니다.
       </p>
 
-      <h2>10. 개인정보의 안전성 확보 조치</h2>
+      <h2>9. 개인정보의 안전성 확보 조치</h2>
       <ul>
         <li>전송 구간 암호화</li>
         <li>Supabase Row Level Security를 통한 사용자별 데이터 접근 제한</li>
@@ -355,7 +396,7 @@
         <li>수집 항목 최소화와 서비스 이용 통계의 계정 식별자 분리</li>
       </ul>
 
-      <h2>11. 개인정보 보호 문의</h2>
+      <h2>10. 개인정보 보호 문의</h2>
       <ul>
         <li>담당: 감정소비 영수증 개인정보 담당</li>
         <li>
@@ -378,7 +419,7 @@
       </p>
 
       <footer>
-        <strong>시행일: 2026년 8월 22일</strong><br />
+        <strong>시행일: 2026년 8월 28일</strong><br />
         감정소비 영수증 개인정보처리방침
       </footer>
     </main>

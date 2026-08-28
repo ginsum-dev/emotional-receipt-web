@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="감정소비 영수증 앱 사용 안내, 자주 묻는 질문과 문의 방법을 확인하세요."
+    />
+    <meta name="theme-color" content="#f7f3e8" />
+    <title>지원 | 감정소비 영수증</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --background: #f7f3e8;
+        --paper: #fffdf3;
+        --text: #25271f;
+        --muted: #65695e;
+        --light: #938c80;
+        --border: #ddd7c8;
+        --accent: #657e48;
+        --accent-dark: #526a3b;
+        --accent-soft: #eef0e3;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--background);
+        color: var(--text);
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", Pretendard,
+          "Noto Sans KR", sans-serif;
+        line-height: 1.7;
+        word-break: keep-all;
+      }
+
+      a {
+        color: var(--accent);
+        text-underline-offset: 3px;
+      }
+
+      .site-header {
+        display: flex;
+        width: min(860px, calc(100% - 32px));
+        min-height: 72px;
+        margin: 0 auto;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+      }
+
+      .brand {
+        color: var(--accent);
+        font-size: 15px;
+        font-weight: 600;
+        letter-spacing: -0.025em;
+        text-decoration: none;
+      }
+
+      .site-header nav {
+        display: flex;
+        gap: 18px;
+      }
+
+      .site-header nav a {
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 500;
+        text-decoration: none;
+      }
+
+      main {
+        width: min(860px, calc(100% - 32px));
+        margin: 12px auto 40px;
+        padding: clamp(24px, 5vw, 56px);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        background: var(--paper);
+        box-shadow: 0 12px 36px rgba(45, 44, 36, 0.06);
+      }
+
+      h1,
+      h2,
+      h3 {
+        line-height: 1.35;
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: clamp(28px, 3vw, 32px);
+        letter-spacing: -0.045em;
+      }
+
+      h2 {
+        margin: 52px 0 16px;
+        padding-top: 6px;
+        font-size: 18px;
+        letter-spacing: -0.025em;
+      }
+
+      h3 {
+        margin: 0 0 8px;
+        font-size: 15px;
+        letter-spacing: -0.015em;
+      }
+
+      p,
+      li {
+        color: var(--muted);
+      }
+
+      .meta {
+        margin: 0;
+        color: var(--light);
+        font-size: 14px;
+      }
+
+      .intro {
+        max-width: 620px;
+        margin: 26px 0 0;
+        font-size: 15px;
+      }
+
+      .contact-card {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        margin-top: 30px;
+        padding: 24px;
+        border-left: 4px solid var(--accent);
+        border-radius: 4px 14px 14px 4px;
+        background: var(--accent-soft);
+      }
+
+      .contact-card p {
+        margin: 0;
+        font-size: 14px;
+      }
+
+      .contact-card a {
+        display: inline-flex;
+        min-height: 36px;
+        padding: 0 12px;
+        align-items: center;
+        justify-content: center;
+        flex: 0 0 auto;
+        border-radius: 999px;
+        background: var(--accent);
+        color: var(--paper);
+        font-size: 14px;
+        font-weight: 800;
+        text-decoration: none;
+      }
+
+      .contact-card a:hover,
+      .contact-card a:focus-visible {
+        background: var(--accent-dark);
+      }
+
+      .quick-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+      }
+
+      .quick-card {
+        padding: 22px;
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        background: #faf8ef;
+      }
+
+      .delete-text {
+        font-size: 15px;
+      }
+
+      .quick-card p {
+        margin: 0;
+        font-size: 14px;
+      }
+
+      .steps {
+        font-size: 14px;
+        padding-left: 22px;
+      }
+
+      .steps li + li {
+        margin-top: 7px;
+      }
+
+      .notice {
+        padding: 18px 20px;
+        border: 1px solid #e4ddd0;
+        border-radius: 12px;
+        background: #faf7ed;
+        font-size: 14px;
+      }
+
+      .notice strong {
+        color: var(--text);
+      }
+
+      .faq-list {
+        border-top: 1px solid var(--border);
+      }
+
+      details {
+        border-bottom: 1px solid var(--border);
+      }
+
+      summary {
+        position: relative;
+        padding: 20px 38px 20px 0;
+        cursor: pointer;
+        font-weight: 750;
+        list-style: none;
+      }
+
+      summary::-webkit-details-marker {
+        display: none;
+      }
+
+      summary::after {
+        position: absolute;
+        top: 20px;
+        right: 4px;
+        color: var(--accent);
+        content: "+";
+        font-size: 22px;
+        font-weight: 400;
+        line-height: 1;
+      }
+
+      details[open] summary::after {
+        content: "−";
+      }
+
+      details p {
+        margin: -2px 38px 20px 0;
+        font-size: 15px;
+      }
+
+      footer {
+        margin-top: 56px;
+        padding-top: 22px;
+        border-top: 1px solid var(--border);
+        color: var(--light);
+        font-size: 13px;
+      }
+
+      footer p {
+        margin-bottom: 6px;
+        color: var(--light);
+      }
+
+      @media (max-width: 600px) {
+        .site-header {
+          min-height: 64px;
+        }
+
+        .site-header nav a:first-child {
+          display: none;
+        }
+
+        main {
+          width: 100%;
+          margin: 0;
+          border: 0;
+          border-radius: 0;
+          box-shadow: none;
+        }
+
+        h2 {
+          margin-top: 42px;
+        }
+
+        .contact-card {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+
+        .quick-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../">감정소비 영수증</a>
+      <nav aria-label="주요 메뉴">
+        <a href="../">앱 소개</a>
+        <a href="../privacy/">개인정보처리방침</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>지원 및 문의</h1>
+      <p class="intro">
+        앱을 사용하며 궁금한 점이나 불편한 점이 있다면 아래 내용을 확인해
+        주세요. <br/>해결되지 않는 문제는 이메일로 보내주시면 확인 후 답변드리겠습니다.
+      </p>
+
+      <div class="contact-card">
+        <div>
+          <p>이메일 문의</p>
+          <h3>jennyjung.dev@gmail.com</h3>
+          <p>문제 상황과 사용 중인 기기·앱 버전을 함께 적어주시면 도움이 됩니다.</p>
+
+        </div>
+        
+      </div>
+
+      <section aria-labelledby="quick-help">
+        <h2 id="quick-help">빠른 도움말</h2>
+        <div class="quick-grid">
+          <article class="quick-card">
+            <h3>기록 수정·삭제</h3>
+            <p>기록 목록에서 원하는 항목을 열면 내용을 수정하거나 삭제할 수 있어요.</p>
+          </article>
+          <article class="quick-card">
+            <h3>회고 알림 설정</h3>
+            <p>설정에서 회고 알림 사용 여부와 알림 받을 시간을 변경할 수 있어요.</p>
+          </article>
+          <article class="quick-card">
+            <h3>월간 리포트</h3>
+            <p>분석 탭에서 월별 소비 흐름과 회고 결과를 확인할 수 있어요.</p>
+          </article>
+          <article class="quick-card">
+            <h3>계정 및 데이터 삭제</h3>
+            <p>설정에서 계정과 서버에 저장된 모든 기록을 직접 삭제할 수 있어요.</p>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="delete-data">
+        <h2 id="delete-data">계정과 데이터 삭제</h2>
+        <p class="delete-text">앱 안에서 다음 순서로 계정과 연결된 모든 데이터를 삭제할 수 있습니다.</p>
+        <ol class="steps">
+          <li>감정소비 영수증 앱에서 <strong>설정</strong>을 엽니다.</li>
+          <li><strong>계정 및 데이터 삭제</strong>를 선택합니다.</li>
+          <li>안내 내용을 확인한 뒤 삭제를 완료합니다.</li>
+        </ol>
+        <p class="notice">
+          <strong>삭제 전 확인해 주세요.</strong> 삭제된 소비·감정·회고 기록은
+          복구할 수 없습니다. 
+        </p>
+      </section>
+
+      <!-- <section aria-labelledby="faq">
+        <h2 id="faq">자주 묻는 질문</h2>
+        <div class="faq-list">
+          <details>
+            <summary>회원가입을 해야 하나요?</summary>
+            <p>아니요. 이름이나 이메일을 입력하지 않고 바로 시작할 수 있습니다.</p>
+          </details>
+          <details>
+            <summary>앱을 삭제하면 기록도 모두 삭제되나요?</summary>
+            <p>
+              아니요. 동기화를 위해 서버에 저장된 기록은 앱을 삭제하는 것만으로
+              지워지지 않습니다. 앱을 삭제하기 전에 설정의 ‘계정 및 데이터 삭제’를
+              이용해 주세요.
+            </p>
+          </details>
+          <details>
+            <summary>알림이 오지 않아요.</summary>
+            <p>
+              앱 설정에서 회고 알림이 켜져 있는지 확인하고, 기기의 설정에서도
+              감정소비 영수증 알림이 허용되어 있는지 확인해 주세요.
+            </p>
+          </details>
+          <details>
+            <summary>기록한 내용은 어디에 저장되나요?</summary>
+            <p>
+              기록 동기화와 분석 제공을 위해 서버에 안전하게 저장됩니다. 자세한
+              처리 방식은 개인정보처리방침에서 확인할 수 있습니다.
+            </p>
+          </details>
+          <details>
+            <summary>감정이나 회고 기록이 의료 목적으로 사용되나요?</summary>
+            <p>
+              아니요. 감정소비 영수증은 의료 서비스가 아니며, 입력한 기록을 의료
+              진단이나 정신건강 판단에 사용하지 않습니다.
+            </p>
+          </details>
+          <details>
+            <summary>문의할 때 어떤 정보를 보내면 좋나요?</summary>
+            <p>
+              사용 중인 기기 모델, 운영체제 버전, 앱 버전과 문제가 발생한 화면·상황을
+              적어 주세요. 소비 금액이나 메모처럼 개인적인 기록 내용은 보내지 않아도 됩니다.
+            </p>
+          </details>
+        </div>
+      </section> -->
+
+      <footer>
+        <p>감정소비 영수증 지원 · <a href="mailto:jennyjung.dev@gmail.com">jennyjung.dev@gmail.com</a></p>
+        <a href="../privacy/">개인정보처리방침</a>
+      </footer>
+    </main>
+  </body>
+</html>
